@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000008
+Source	CONTRIB
+Platform	IMU_Nishizuka
+Sample_Type	cell line
+Included_In_Summary	yes
+Cancer_Type	Breast, Cervix, Stomach, Colon
+RPPA_Batch_ID	NA
+Species	Homo sapiens
+Num_Samples	2400
+Num_Antibodies	44
+Normalization_Method	Standard deviation
+Normalization_Description	Standard deviation
+Dataset_Description	Colony formation
+Comments	NA
+Reference	Kume et al., Sci Rep
+PMID	27181033
+TCPA_Release	"4.2"

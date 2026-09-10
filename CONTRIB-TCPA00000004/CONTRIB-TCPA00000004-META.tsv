@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000004
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	patient tumor
+Included_In_Summary	yes
+Cancer_Type	Osteosarcoma
+RPPA_Batch_ID	133
+Species	Homo sapiens
+Num_Samples	36
+Num_Antibodies	299
+Normalization_Method	Loading Control
+Normalization_Description	Loading Control
+Dataset_Description	Osteosarcoma from pediatric and adult patients
+Comments	NA
+Reference	Wu et al., Nature Communications 2020
+PMID	32081846
+TCPA_Release	"4.2"

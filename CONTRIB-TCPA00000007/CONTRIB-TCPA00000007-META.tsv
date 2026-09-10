@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000007
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	cell line
+Included_In_Summary	yes
+Cancer_Type	Stomach
+RPPA_Batch_ID	NA
+Species	Homo sapiens
+Num_Samples	480
+Num_Antibodies	202
+Normalization_Method	Loading Control
+Normalization_Description	Loading Control
+Dataset_Description	"5-fluorouracil, cisplatin, etoposide, docetaxel"
+Comments	NA
+Reference	NA
+PMID	39461475
+TCPA_Release	4.2

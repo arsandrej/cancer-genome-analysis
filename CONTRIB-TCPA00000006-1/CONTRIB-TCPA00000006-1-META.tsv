@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000006-1
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	patient tumor
+Included_In_Summary	yes
+Cancer_Type	Colon Cancer
+RPPA_Batch_ID	142
+Species	Homo sapiens
+Num_Samples	42
+Num_Antibodies	293
+Normalization_Method	Loading Control
+Normalization_Description	NormLog2 MedianCentered
+Dataset_Description	Colorectal cancer
+Comments	Each ID has three sample numbers representing different regions from a single tumor.
+Reference	NA
+PMID	NA
+TCPA_Release	"4.2"

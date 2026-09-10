@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000011
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	PDX tumor
+Included_In_Summary	yes
+Cancer_Type	Osteosarcoma
+RPPA_Batch_ID	159
+Species	Homo sapiens
+Num_Samples	19
+Num_Antibodies	377
+Normalization_Method	Loading Control
+Normalization_Description	Loading Control
+Dataset_Description	Patient Derived Osteosarcoma Xenograft Models from the Pediatric Preclinical Testing Program
+Comments	NA
+Reference	
+PMID	
+TCPA_Release	"4.2"

@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000009
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	patient tumor
+Included_In_Summary	yes
+Cancer_Type	human tissue_liver
+RPPA_Batch_ID	142
+Species	Homo sapiens
+Num_Samples	259
+Num_Antibodies	293
+Normalization_Method	Loading Control
+Normalization_Description	Loading Control
+Dataset_Description	NA
+Comments	NA
+Reference	NA
+PMID	NA
+TCPA_Release	"4.2"

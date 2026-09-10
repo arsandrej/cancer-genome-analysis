@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000006-2
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	patient tumor
+Included_In_Summary	yes
+Cancer_Type	Stomach Cancer
+RPPA_Batch_ID	142
+Species	Homo sapiens
+Num_Samples	30
+Num_Antibodies	293
+Normalization_Method	Loading Control
+Normalization_Description	NormLog2 MedianCentered
+Dataset_Description	Stomach cancer
+Comments	Each ID has three sample numbers representing different regions (T1, T2, and T3) from a single tumor.
+Reference	Sasaki et al., PLoS One 2020
+PMID	33027286
+TCPA_Release	"4.2"

@@ -1,0 +1,17 @@
+Dataset_ID	CONTRIB-TCPA00000005
+Source	CONTRIB
+Platform	MDA_RPPA_Core
+Sample_Type	cell line
+Included_In_Summary	yes
+Cancer_Type	Leukemia
+RPPA_Batch_ID	102
+Species	Homo sapiens
+Num_Samples	85
+Num_Antibodies	285
+Normalization_Method	Loading Control
+Normalization_Description	NormLog2 MedianCentered
+Dataset_Description	Leukemia
+Comments	NA
+Reference	NA
+PMID	NA
+TCPA_Release	"4.2"
