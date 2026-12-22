@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+cd "$(dirname "$0")/../data/raw" || exit 1
+
 for dir in CONTRIB-TCPA*/; do
     [ -d "$dir" ] || continue
 
